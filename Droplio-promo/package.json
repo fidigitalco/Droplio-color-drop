@@ -1,0 +1,20 @@
+{
+  "name": "droplio-promo",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render:az": "remotion render DroplioStory out/droplio-story-az.mp4 --props={\"lang\":\"az\"}",
+    "render:en": "remotion render DroplioStory out/droplio-story-en.mp4 --props={\"lang\":\"en\"}"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.543",
+    "@remotion/google-fonts": "4.0.543",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
