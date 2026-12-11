@@ -2,6 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
 import { Alert, Pressable, StyleSheet, Text, View } from 'react-native';
 import { UI } from '../data/cosmetics';
+import { TELEGRAM_SUPPORT_URL, openTelegramSupport } from '../config/support';
 import { AdManager } from '../managers/AdManager';
 import { AudioManager } from '../managers/AudioManager';
 import { useGameStore } from '../store/GameStore';
@@ -40,6 +41,11 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
         {privacy && (
           <Pressable style={s.link} onPress={() => AdManager.showPrivacyOptions()}>
             <Text style={s.linkText}>Privacy options</Text>
+          </Pressable>
+        )}
+        {TELEGRAM_SUPPORT_URL && (
+          <Pressable style={s.link} onPress={() => void openTelegramSupport().catch(() => {})}>
+            <Text style={s.linkText}>Telegram support</Text>
           </Pressable>
         )}
         <Pressable
