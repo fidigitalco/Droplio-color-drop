@@ -52,3 +52,6 @@ tools/screenshots/.build/
 # video tooling repos (separate git clones)
 remotion/
 generative-media-skills/
+Droplio-android-keys/
+*.aab
+keystore.properties
